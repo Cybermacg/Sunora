@@ -1,5 +1,5 @@
 import solarEnergy from '../assets/solar-energy.jpg'
-import blackEngineers from '../assets/blackEngineers.jpg'
+import blackEngineers from '../assets/blackengineers.jpg'
 import  History from '../assets/history.svg'
 import rightArrow from '../assets/chevron-right.svg'
 const WhoWeAre =() =>{
