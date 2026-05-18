@@ -22,7 +22,7 @@ const Projects = () => {
                 </div>
                 <div className="grid gap-6 grid-cols-1 grid-rows-4 md:grid-rows-2 md:grid-cols-2 lg:grid-cols-2 ">
                     <div className="bg-white relative overflow-hidden rounded-3xl   h-80">
-                        <img className='w-full h-full object-cover  rounded-3xl' loading='lazy' src={commercialSolar} alt='a commercial solar station project' />
+                        <img className='w-full h-full object-cover  rounded-3xl' src={commercialSolar} alt='a commercial solar station project' />
                         <div className="absolute inset-0 bg-gradient-to-t from-slate-800 via-slate-900/20 to-transparent"></div>
                         <div className='absolute flex flex-col gap-3 p-5 bottom-0 left-0 p-8'>
                             <h1 className='font-space  text-white'>Commercial</h1>
@@ -34,7 +34,7 @@ const Projects = () => {
                         </div>
                     </div>
                     <div className="bg-white relative overflow-hidden rounded-3xl  h-80">
-                        <img className='w-full h-full object-cover rounded-xl ' loading='lazy' src={residentialSolar} alt='a residential solar station'/>
+                        <img className='w-full h-full object-cover rounded-xl ' src={residentialSolar} alt='a residential solar station'/>
                          <div className="absolute inset-0 bg-gradient-to-t from-slate-900 via-slate-900/20 to-transparent"></div>
                           <div className='absolute flex flex-col gap-3 p-5 bottom-0 left-0 p-8'>
                             <h1 className='font-space  text-white'>Residential</h1>
@@ -46,7 +46,7 @@ const Projects = () => {
                         </div>
                     </div>
                     <div className="bg-white relative overflow-hidden rounded-3xl h-80">
-                        <img className='w-full h-full object-cover'loading='lazy' src={solarCleaning} alt='solar station preventive maintenance'/>
+                        <img className='w-full h-full object-cover' src={solarCleaning} alt='solar station preventive maintenance'/>
                          <div className="absolute inset-0 bg-gradient-to-t from-slate-900 via-slate-900/20 to-transparent"></div>
                           <div className='absolute flex flex-col gap-3 p-5 bottom-0 left-0 p-8'>
                             <h1 className='font-space  text-white'>Maintenance</h1>
@@ -58,7 +58,7 @@ const Projects = () => {
                         </div>
                     </div>
                     <div className="bg-white relative overflow-hidden rounded-3xl h-80">
-                        <img className='w-full h-full object-cover'loading='lazy' src={energyStorage} alt='lithuim batteries'/>
+                        <img className='w-full h-full object-cover' src={energyStorage} alt='lithuim batteries'/>
                          <div className="absolute inset-0 bg-gradient-to-t from-slate-900 via-slate-900/20 to-transparent"></div>
                           <div className='absolute flex flex-col gap-3 bottom-0 left-0 p-8'>
                             <h1 className='font-space  text-white'>Energy Storage</h1>
